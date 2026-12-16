@@ -1,0 +1,14 @@
+@page
+@{
+    ViewData["Title"] = "Home";
+}
+
+<a href="/counter">Counter</a>
+
+<h1>Hello World</h1>
+
+<button hx-get="/hello" hx-target="#result">
+    クリック
+</button>
+
+<div id="result"></div>

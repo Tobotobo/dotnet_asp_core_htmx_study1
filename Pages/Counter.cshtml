@@ -1,0 +1,24 @@
+@page
+@model MyApp.Pages.CounterModel
+@{
+    ViewData["Title"] = "Counter";
+}
+
+<a href="/">Home</a>
+
+<h1>Counter</h1>
+
+<form id="counter"
+      hx-post="?handler=Increment"
+      hx-target="this"
+      hx-select="#counter"
+      hx-swap="outerHTML">
+
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" name="count" value="@Model.Count">
+
+    <p>Current count: @Model.Count</p>
+
+    <button type="submit">Click me</button>
+</form>
