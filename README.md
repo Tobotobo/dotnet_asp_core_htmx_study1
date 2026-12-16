@@ -2,7 +2,7 @@
 
 ## 概要
 
-ASP.NET Core の空のプロジェクトから、htmx を使ったカウンターページの作成までを順に試す
+ASP.NET Core の空のプロジェクトから、htmx を使ったカウンターページの作成まで順に試す
 
 * 技術スタック：ASP.NET Core (.NET 10) + Razor Pages (SSR) + htmx v4
 * フロントエンド：HTML/CSS を基本とし、JavaScript と外部ライブラリへの依存を最小限にする
