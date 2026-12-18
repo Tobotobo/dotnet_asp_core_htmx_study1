@@ -1,4 +1,4 @@
-# dotnet_asp_core_htmx_study
+# dotnet_asp_core_htmx_study1
 
 ## 概要
 
